@@ -46,22 +46,22 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/marked": "^4.3.2",
-    "@types/turndown": "^5.0.5",
-    "@typescript-eslint/parser": "~8.59.0",
-    "eslint": "^9.29.0",
-    "eslint-plugin-n8n-nodes-base": "^1.16.3",
-    "gulp": "^5.0.0",
-    "jest": "^30.0.3",
-    "prettier": "^3.5.3",
-    "ts-jest": "^29.2.5",
-    "typescript": "^5.8.2"
+    "@types/turndown": "^5.0.6",
+    "@typescript-eslint/parser": "~8.78.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-n8n-nodes-base": "^2.0.0",
+    "gulp": "^5.0.1",
+    "jest": "^30.5.2",
+    "prettier": "^3.10.3",
+    "ts-jest": "^29.4.16",
+    "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "n8n-workflow": "^1.82.0"
   },
   "dependencies": {
     "marked": "^4.3.0",
-    "substack-api": "^4.0.0",
-    "turndown": "^7.2.0"
+    "substack-api": "^4.0.2",
+    "turndown": "^7.2.5"
   }
 }
